@@ -1,6 +1,6 @@
 # 三輪くるみ 全身原画版 v38
 
-v37のVTube Studio実機確認で見つかった隙間を対象にした開発版です。v38はCubism Coreで確認済みで、VTube Studioでの再生確認は今後行います。
+v37のVTube Studio実機確認で見つかった隙間を対象にした開発版です。v38はCubism Coreでの比較に加え、VTube Studioで正面待機とおじぎ後の待機復帰を確認しました。
 
 - あいさつでは、右袖の付け根がブラウスに重なるように調整しました。
 - 紹介では、右袖のひじで上下の布が重なる幅を広げました。
@@ -12,6 +12,7 @@ Cubism Coreで各動作を全身で比較しました。開始時と終了時の
 - [全身の連続比較動画](preview/kurumi-v38-motion-comparison.mp4)
 - [3動作の拡大比較](verification/motion-seams-before-after.jpg)
 - [Cubism Coreの検証結果](verification/core-check.json)
+- [Cubism EditorとVTube Studioの表示確認](verification/editor-display-check.md)
 - [VTube Studio用モデル](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/illustration-fullbody-v38--kurumi-illustration-v38-sdk50.zip)
 - [Cubism Editor用CMO3](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/illustration-fullbody-v38--source--kurumi-illustration-v38-cmo3.zip)
 
