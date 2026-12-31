@@ -4,6 +4,7 @@
 
 [公開ページ](https://tyamada.github.io/kurumi-live2d/) · [開発版の配布ファイル](ARTIFACTS.md) · [利用条件](LICENSE.md) · [音声クレジット](AUDIO-CREDITS.md)
 
+- [制服原画 第43稿（16姿勢・8方向の原画と修正前後の比較）](development/uniform-v43/README.md)
 - [3Dボーン版 v1・おじぎ原画合わせ（実機確認済みの開発版）](development/3d-bone-v1-bow-art-aligned/README.md)
 - [原画修正版・口元修正版 v1（VTube Studio用開発版）](development/art-revision-v1/mouth-vts-v1/README.md) · [音声付き紹介動画（YouTube）](https://youtu.be/B9i5WSX_iX0)
 - [全身原画版の制作履歴と比較動画](development/illustration-fullbody-history.md)
