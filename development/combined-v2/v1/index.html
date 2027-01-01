@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>くるみ｜髪と制服</title>
+<style>body{background:#edf2f6;color:#172a42;font:16px system-ui;max-width:1120px;margin:3vh auto}main{display:flex;gap:10px;text-align:center}article{flex:1}div{background:white;position:relative;overflow:hidden}img{position:absolute}select,button{font:inherit;padding:7px;border:1px solid #afbeca;border-radius:6px;background:white}</style>
+<h2>くるみ　素体第3稿 × ヘアー第38稿 × 制服第43稿</h2>
+<select id="pose"></select> <select id="angle"></select> <button>肩と襟を拡大</button> <a href="audit.csv">照合表</a>
+<main></main>
+<script src="labels.js"></script><script>
+const [p,d]=labels,sel=document.querySelectorAll('select'),main=document.querySelector('main')
+;[p,d].forEach((obj,i)=>Object.entries(obj).forEach(([k,v])=>sel[i].add(new Option(v,k))))
+let z=false
+function draw(){let f=sel[0].value,i=+sel[1].value,w=z?310:460,h=z?220:620;main.innerHTML=''
+for(let [k,name] of [['before','修正前'],['after','修正後']]){let a=document.createElement('article');a.innerHTML='<h3>'+name+'</h3><div style="aspect-ratio:'+w+'/'+h+'"><img style="width:'+184000/w+'%;left:'+-100*(i%4*460+(z?75:0))/w+'%;top:'+-100*((i>>2)*620+(z?68:0))/h+'%" src="'+k+'/'+f+'.png"></div>';main.append(a)}}
+document.onchange=draw;document.querySelector('button').onclick=function(){z=!z;this.textContent=z?'全身を表示':'肩と襟を拡大';draw()};draw()
+</script></html>
