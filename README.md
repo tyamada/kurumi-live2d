@@ -7,6 +7,7 @@
 - [素体原画 第3稿・追加原画（全168枚）と比較資料](development/sotai-v3/README.md) · [7動作の仕様書](development/sotai-v3/motions.md)
 - [ヘアー合成原画 第38稿・部位別原画768コマと再合成の照合結果](development/hair-v38/README.md)
 - [ヘアー毛束別原画 第5案基準（全168枚）・編集用SVG・透過素材・再合成と照合結果](development/hair-strands-v5/README.md)
+- [毛束別統合原画 第2稿（全168枚）・初稿からの透過差分・再合成手順・比較資料と照合結果](development/strand-combined-v2/README.md)
 - [制服原画 第43稿（16姿勢・8方向の原画と修正前後の比較）](development/uniform-v43/README.md) · [部位別原画768コマと再合成の照合結果](development/uniform-v43/parts/README.md)
 - [統合原画 第2稿（基本128コマ）・第1稿と第2稿の透過差分・再合成と照合結果](development/combined-v2/README.md)
 - [追加原画40枚（顔向き・開口・呼吸）と透過素材480枚](development/combined-v2/extra40/README.md)
