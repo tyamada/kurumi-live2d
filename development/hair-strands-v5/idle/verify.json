@@ -1,0 +1,58 @@
+[
+  {
+    "i": 1,
+    "parts": 39,
+    "dx": 13257,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  },
+  {
+    "i": 2,
+    "parts": 32,
+    "dx": 13899,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  },
+  {
+    "i": 3,
+    "parts": 29,
+    "dx": 14855,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  },
+  {
+    "i": 4,
+    "parts": 30,
+    "dx": 14633,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  },
+  {
+    "i": 5,
+    "parts": 29,
+    "dx": 14050,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  },
+  {
+    "i": 6,
+    "parts": 32,
+    "dx": 13690,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  },
+  {
+    "i": 7,
+    "parts": 39,
+    "dx": 13690,
+    "low": 0,
+    "dot": 0,
+    "rebuild": true
+  }
+]
