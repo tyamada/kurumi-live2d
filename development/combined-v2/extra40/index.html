@@ -1,0 +1,12 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>くるみ｜追加40枚</title>
+<style>body{background:#edf2f6;color:#172a42;font:16px system-ui;max-width:1440px;margin:3vh auto}main{display:flex;gap:8px;text-align:center}article{flex:1}div{background:white;position:relative;overflow:hidden}img{position:absolute;left:0;top:0;width:100%}select,button{font:inherit;padding:7px;border:1px solid #afbeca;border-radius:6px;background:white}.z img{width:200%;left:-50%}.z div{aspect-ratio:230/232}div{aspect-ratio:460/620}</style>
+<h2>くるみ　顔向き・開口・呼吸</h2>
+<select></select> <button>上半身を拡大</button> <a href="faces.png">顔向きと開口</a>　<a href="breath.png">呼吸</a>
+<main></main>
+<script src="list.js"></script><script>
+const sel=document.querySelector('select'),main=document.querySelector('main')
+frames.forEach(([k,d],i)=>sel.add(new Option(k,i)))
+function draw(){let [f,d]=frames[sel.selectedIndex];main.innerHTML=''
+for(let [k,name] of [['reference','待機'],['base','素体'],['hair','髪'],['uniform','制服'],['draft','統合初稿'],['art','統合修正後']]){let a=document.createElement('article');a.innerHTML='<h3>'+name+'</h3><div><a href="'+k+'/'+(k=='reference'?d:f)+'.png"><img src="'+k+'/'+(k=='reference'?d:f)+'.png"></a></div>';main.append(a)}}
+sel.onchange=draw;document.querySelector('button').onclick=function(){this.textContent=main.classList.toggle('z')?'全身を表示':'上半身を拡大'};draw()
+</script></html>
