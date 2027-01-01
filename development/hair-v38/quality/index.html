@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>くるみ ヘアー合成原画 第38稿</title>
+<style>body{max-width:1608px;background:#f0f5fa;color:#1b3347;margin:2% auto;padding:0 2%;font:16px/1.65 system-ui}select,a{font-size:17px;padding:5px;color:#075883}img{width:100%}nav{position:sticky;top:0;background:#f0f5fa;padding:8px 0}</style>
+<h1>くるみ　ヘアー合成原画 第38稿</h1>
+<p>静止原画として128コマを採用。正面12コマの上腕とポニーテールの境界を修正しました。<a href="README.md">判定記録</a></p><nav><select></select><a id="art">第38稿の全身</a><a href="pairs.png">修正4例</a><a href="marked.png">変更箇所</a><a href="detail.png">部位別比較</a><a href="full.png">全身一覧</a><a href="audit.csv">測定表</a>
+<br>素体 ／ 後ろ髪 ／ 長い横髪 ／ 短い横髪 ／ 前髪 ／ ポニーテール ／ シュシュ ／ <b>第37稿 ／ 第38稿</b></nav>
+<p>上から正面、右前45°、右側面、右後45°、背面、左後45°、左側面、左前45°。各方向の上段は段差候補が最多の領域、下段は色差候補が最多の領域。同じ場所の場合があります。画像を押すと原寸表示できます。</p>
+<a id="detail"><img alt="素体と各部位と修正前後の比較"></a><script src="labels.js"></script><script>
+let q=document.querySelector('select');for(let [k,v]of Object.entries(poses))q.add(new Option(v,k));q.value="fist";q.onchange=()=>{document.querySelector('img').src=document.querySelector('#detail').href='review/'+q.value+'.png';document.querySelector('#art').href='../reference/'+q.value+'.png'};q.onchange()
+</script></html>
