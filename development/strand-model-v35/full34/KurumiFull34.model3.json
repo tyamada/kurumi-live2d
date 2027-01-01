@@ -1,0 +1,22 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "KurumiFull34.moc3",
+    "Textures": [
+      "texture_0.png",
+      "texture_1.png",
+      "texture_2.png",
+      "texture_3.png"
+    ],
+    "DisplayInfo": "KurumiFull34.cdi3.json",
+    "Motions": {
+      "Explain": [
+        {
+          "File": "Explain.motion3.json",
+          "FadeInTime": 0.15,
+          "FadeOutTime": 0.15
+        }
+      ]
+    }
+  }
+}

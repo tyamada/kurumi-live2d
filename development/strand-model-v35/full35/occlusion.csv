@@ -1,0 +1,11 @@
+pose,model,layer,width,y,left,right
+raise,source,visible,131,347,162,292
+raise,34,Pleat,134,345,162,295
+raise,34,all,131,341,163,293
+raise,35,Pleat,131,347,164,294
+raise,35,all,131,347,164,294
+palm,source,visible,133,357,166,298
+palm,34,Pleat,139,349,158,296
+palm,34,all,132,353,165,296
+palm,35,Pleat,134,351,161,294
+palm,35,all,132,357,166,297

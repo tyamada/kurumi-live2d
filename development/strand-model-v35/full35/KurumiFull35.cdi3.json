@@ -1,0 +1,497 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamView",
+			"GroupId": "",
+			"Name": "視点"
+		},
+		{
+			"Id": "ParamExplain",
+			"GroupId": "",
+			"Name": "待機・説明・掌返し"
+		},
+		{
+			"Id": "ParamLCurlThumb",
+			"GroupId": "",
+			"Name": "左親指"
+		},
+		{
+			"Id": "ParamLCurlIndex",
+			"GroupId": "",
+			"Name": "左人差し指"
+		},
+		{
+			"Id": "ParamLCurlMiddle",
+			"GroupId": "",
+			"Name": "左中指"
+		},
+		{
+			"Id": "ParamLCurlRing",
+			"GroupId": "",
+			"Name": "左薬指"
+		},
+		{
+			"Id": "ParamLCurlLittle",
+			"GroupId": "",
+			"Name": "左小指"
+		},
+		{
+			"Id": "ParamRCurlThumb",
+			"GroupId": "",
+			"Name": "右親指"
+		},
+		{
+			"Id": "ParamRCurlIndex",
+			"GroupId": "",
+			"Name": "右人差し指"
+		},
+		{
+			"Id": "ParamRCurlMiddle",
+			"GroupId": "",
+			"Name": "右中指"
+		},
+		{
+			"Id": "ParamRCurlRing",
+			"GroupId": "",
+			"Name": "右薬指"
+		},
+		{
+			"Id": "ParamRCurlLittle",
+			"GroupId": "",
+			"Name": "右小指"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "LLUpper",
+			"Name": "LLUpper"
+		},
+		{
+			"Id": "LLForearm",
+			"Name": "LLForearm"
+		},
+		{
+			"Id": "LLSleeve",
+			"Name": "LLSleeve"
+		},
+		{
+			"Id": "LLCuff",
+			"Name": "LLCuff"
+		},
+		{
+			"Id": "LShirt",
+			"Name": "LShirt"
+		},
+		{
+			"Id": "LPlacket",
+			"Name": "LPlacket"
+		},
+		{
+			"Id": "LRibbon",
+			"Name": "LRibbon"
+		},
+		{
+			"Id": "LPalm",
+			"Name": "LPalm"
+		},
+		{
+			"Id": "LBand",
+			"Name": "LBand"
+		},
+		{
+			"Id": "LDial",
+			"Name": "LDial"
+		},
+		{
+			"Id": "LThumb0Ink",
+			"Name": "LThumb0Ink"
+		},
+		{
+			"Id": "LThumb0Fill",
+			"Name": "LThumb0Fill"
+		},
+		{
+			"Id": "LThumb1Ink",
+			"Name": "LThumb1Ink"
+		},
+		{
+			"Id": "LThumb1Fill",
+			"Name": "LThumb1Fill"
+		},
+		{
+			"Id": "LThumb2Ink",
+			"Name": "LThumb2Ink"
+		},
+		{
+			"Id": "LThumb2Fill",
+			"Name": "LThumb2Fill"
+		},
+		{
+			"Id": "LIndex0Ink",
+			"Name": "LIndex0Ink"
+		},
+		{
+			"Id": "LIndex0Fill",
+			"Name": "LIndex0Fill"
+		},
+		{
+			"Id": "LIndex1Ink",
+			"Name": "LIndex1Ink"
+		},
+		{
+			"Id": "LIndex1Fill",
+			"Name": "LIndex1Fill"
+		},
+		{
+			"Id": "LIndex2Ink",
+			"Name": "LIndex2Ink"
+		},
+		{
+			"Id": "LIndex2Fill",
+			"Name": "LIndex2Fill"
+		},
+		{
+			"Id": "LMiddle0Ink",
+			"Name": "LMiddle0Ink"
+		},
+		{
+			"Id": "LMiddle0Fill",
+			"Name": "LMiddle0Fill"
+		},
+		{
+			"Id": "LMiddle1Ink",
+			"Name": "LMiddle1Ink"
+		},
+		{
+			"Id": "LMiddle1Fill",
+			"Name": "LMiddle1Fill"
+		},
+		{
+			"Id": "LMiddle2Ink",
+			"Name": "LMiddle2Ink"
+		},
+		{
+			"Id": "LMiddle2Fill",
+			"Name": "LMiddle2Fill"
+		},
+		{
+			"Id": "LRing0Ink",
+			"Name": "LRing0Ink"
+		},
+		{
+			"Id": "LRing0Fill",
+			"Name": "LRing0Fill"
+		},
+		{
+			"Id": "LRing1Ink",
+			"Name": "LRing1Ink"
+		},
+		{
+			"Id": "LRing1Fill",
+			"Name": "LRing1Fill"
+		},
+		{
+			"Id": "LRing2Ink",
+			"Name": "LRing2Ink"
+		},
+		{
+			"Id": "LRing2Fill",
+			"Name": "LRing2Fill"
+		},
+		{
+			"Id": "LLittle0Ink",
+			"Name": "LLittle0Ink"
+		},
+		{
+			"Id": "LLittle0Fill",
+			"Name": "LLittle0Fill"
+		},
+		{
+			"Id": "LLittle1Ink",
+			"Name": "LLittle1Ink"
+		},
+		{
+			"Id": "LLittle1Fill",
+			"Name": "LLittle1Fill"
+		},
+		{
+			"Id": "LLittle2Ink",
+			"Name": "LLittle2Ink"
+		},
+		{
+			"Id": "LLittle2Fill",
+			"Name": "LLittle2Fill"
+		},
+		{
+			"Id": "RPalmInk",
+			"Name": "RPalmInk"
+		},
+		{
+			"Id": "RPalmFill",
+			"Name": "RPalmFill"
+		},
+		{
+			"Id": "RWrist",
+			"Name": "RWrist"
+		},
+		{
+			"Id": "RCrease",
+			"Name": "RCrease"
+		},
+		{
+			"Id": "RThumb0Ink",
+			"Name": "RThumb0Ink"
+		},
+		{
+			"Id": "RThumb0Fill",
+			"Name": "RThumb0Fill"
+		},
+		{
+			"Id": "RThumb1Ink",
+			"Name": "RThumb1Ink"
+		},
+		{
+			"Id": "RThumb1Fill",
+			"Name": "RThumb1Fill"
+		},
+		{
+			"Id": "RThumb2Ink",
+			"Name": "RThumb2Ink"
+		},
+		{
+			"Id": "RThumb2Fill",
+			"Name": "RThumb2Fill"
+		},
+		{
+			"Id": "RIndex0Ink",
+			"Name": "RIndex0Ink"
+		},
+		{
+			"Id": "RIndex0Fill",
+			"Name": "RIndex0Fill"
+		},
+		{
+			"Id": "RIndex1Ink",
+			"Name": "RIndex1Ink"
+		},
+		{
+			"Id": "RIndex1Fill",
+			"Name": "RIndex1Fill"
+		},
+		{
+			"Id": "RIndex2Ink",
+			"Name": "RIndex2Ink"
+		},
+		{
+			"Id": "RIndex2Fill",
+			"Name": "RIndex2Fill"
+		},
+		{
+			"Id": "RMiddle0Ink",
+			"Name": "RMiddle0Ink"
+		},
+		{
+			"Id": "RMiddle0Fill",
+			"Name": "RMiddle0Fill"
+		},
+		{
+			"Id": "RMiddle1Ink",
+			"Name": "RMiddle1Ink"
+		},
+		{
+			"Id": "RMiddle1Fill",
+			"Name": "RMiddle1Fill"
+		},
+		{
+			"Id": "RMiddle2Ink",
+			"Name": "RMiddle2Ink"
+		},
+		{
+			"Id": "RMiddle2Fill",
+			"Name": "RMiddle2Fill"
+		},
+		{
+			"Id": "RRing0Ink",
+			"Name": "RRing0Ink"
+		},
+		{
+			"Id": "RRing0Fill",
+			"Name": "RRing0Fill"
+		},
+		{
+			"Id": "RRing1Ink",
+			"Name": "RRing1Ink"
+		},
+		{
+			"Id": "RRing1Fill",
+			"Name": "RRing1Fill"
+		},
+		{
+			"Id": "RRing2Ink",
+			"Name": "RRing2Ink"
+		},
+		{
+			"Id": "RRing2Fill",
+			"Name": "RRing2Fill"
+		},
+		{
+			"Id": "RLittle0Ink",
+			"Name": "RLittle0Ink"
+		},
+		{
+			"Id": "RLittle0Fill",
+			"Name": "RLittle0Fill"
+		},
+		{
+			"Id": "RLittle1Ink",
+			"Name": "RLittle1Ink"
+		},
+		{
+			"Id": "RLittle1Fill",
+			"Name": "RLittle1Fill"
+		},
+		{
+			"Id": "RLittle2Ink",
+			"Name": "RLittle2Ink"
+		},
+		{
+			"Id": "RLittle2Fill",
+			"Name": "RLittle2Fill"
+		},
+		{
+			"Id": "RUpper",
+			"Name": "RUpper"
+		},
+		{
+			"Id": "RSleeve",
+			"Name": "RSleeve"
+		},
+		{
+			"Id": "RCuff",
+			"Name": "RCuff"
+		},
+		{
+			"Id": "RForearm",
+			"Name": "RForearm"
+		},
+		{
+			"Id": "RShoulder",
+			"Name": "RShoulder"
+		},
+		{
+			"Id": "RElbow",
+			"Name": "RElbow"
+		},
+		{
+			"Id": "LeftShoulder",
+			"Name": "LeftShoulder"
+		},
+		{
+			"Id": "LeftElbow",
+			"Name": "LeftElbow"
+		},
+		{
+			"Id": "Waistband",
+			"Name": "Waistband"
+		},
+		{
+			"Id": "Pleat00",
+			"Name": "Pleat00"
+		},
+		{
+			"Id": "Pleat01",
+			"Name": "Pleat01"
+		},
+		{
+			"Id": "Pleat02",
+			"Name": "Pleat02"
+		},
+		{
+			"Id": "Pleat03",
+			"Name": "Pleat03"
+		},
+		{
+			"Id": "Pleat04",
+			"Name": "Pleat04"
+		},
+		{
+			"Id": "Pleat05",
+			"Name": "Pleat05"
+		},
+		{
+			"Id": "Pleat06",
+			"Name": "Pleat06"
+		},
+		{
+			"Id": "Pleat07",
+			"Name": "Pleat07"
+		},
+		{
+			"Id": "Pleat08",
+			"Name": "Pleat08"
+		},
+		{
+			"Id": "Pelvis",
+			"Name": "Pelvis"
+		},
+		{
+			"Id": "RightThigh",
+			"Name": "RightThigh"
+		},
+		{
+			"Id": "RightShin",
+			"Name": "RightShin"
+		},
+		{
+			"Id": "RightSock",
+			"Name": "RightSock"
+		},
+		{
+			"Id": "RightShoe",
+			"Name": "RightShoe"
+		},
+		{
+			"Id": "RightKnee",
+			"Name": "RightKnee"
+		},
+		{
+			"Id": "RightAnkle",
+			"Name": "RightAnkle"
+		},
+		{
+			"Id": "RightHip",
+			"Name": "RightHip"
+		},
+		{
+			"Id": "LeftThigh",
+			"Name": "LeftThigh"
+		},
+		{
+			"Id": "LeftShin",
+			"Name": "LeftShin"
+		},
+		{
+			"Id": "LeftSock",
+			"Name": "LeftSock"
+		},
+		{
+			"Id": "LeftShoe",
+			"Name": "LeftShoe"
+		},
+		{
+			"Id": "LeftKnee",
+			"Name": "LeftKnee"
+		},
+		{
+			"Id": "LeftAnkle",
+			"Name": "LeftAnkle"
+		},
+		{
+			"Id": "LeftHip",
+			"Name": "LeftHip"
+		}
+	]
+}
